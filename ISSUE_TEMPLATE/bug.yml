@@ -1,0 +1,37 @@
+name: Bug
+description: Something is broken or behaves differently from what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: URL, app version, or page.
+      placeholder: https://preview.peakaustralia.com/en/coaches/
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      multiple: true
+      options: [Desktop, Phone, Tablet, iPhone app, Android app]
+  - type: textarea
+    id: screens
+    attributes:
+      label: Screenshots or recording

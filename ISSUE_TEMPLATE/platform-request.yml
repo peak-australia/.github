@@ -1,0 +1,27 @@
+name: Platform request
+description: Ask for a change outside this repository (an API endpoint or field, a shared package, a new image or video).
+labels: [platform]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What do you need
+      options:
+        - A new or changed API endpoint or response field
+        - A change to a shared package (@peak/shared, @peak/ui, @peak/seeds)
+        - A new image or video on the assets CDN
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: Details
+      description: What the page or feature needs, and why. For media, attach the source file at the highest quality you have.
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Needed by
+      placeholder: a date, or the launch it blocks
