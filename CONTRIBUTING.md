@@ -1,18 +1,12 @@
 <div align="center">
 
-<a href="https://peakaustralia.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://assets.peakaustralia.com/logos/dark/logo.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://assets.peakaustralia.com/logos/light/logo.svg">
-    <img alt="Peak" src="https://assets.peakaustralia.com/logos/light/logo.svg" width="180">
-  </picture>
-</a>
+<img alt="Contributing to Peak" src="https://raw.githubusercontent.com/peak-australia/.github/main/assets/readme-banner-repo.webp" width="100%">
 
-### CONTRIBUTING
+<p>
+<a href="./SECURITY.md"><img alt="Security" src="https://img.shields.io/badge/Security-000000?style=for-the-badge&labelColor=000000&logo=letsencrypt&logoColor=white"></a>
+</p>
 
 </div>
-
-# Contributing
 
 Each repository has its own `CONTRIBUTING.md` with its setup, checks and rules; read that first. Where a repository has none, this applies:
 
@@ -43,7 +37,7 @@ gate -> live : "yes: deploys to"
 <!-- diagram:start id="how-work-flows" hash="aab68ecc67cd" -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/how-work-flows.dark.svg">
-  <img alt="How work flows: 7 nodes, 6 connections. Work happens on a feat branch, which opens a pull request into dev. The PR flow check moves any pull request aimed at main back to dev, and the checks must pass before one approval and a squash merge. Merging into dev deploys the preview site. The platform team promotes dev to main in its own pull request, and the release gate deploys production only when every check passed and an approver signed off." src="assets/diagrams/how-work-flows.svg">
+  <img alt="How work flows: 7 nodes, 6 connections. Work happens on a feat branch, which opens a pull request into dev. The PR flow check moves any pull request aimed at main back to dev, and the checks must pass before one approval and a squash merge. Merging into dev deploys the preview site. The platform team promotes dev to main in its own pull request, and the release gate deploys production only when every check passed and an approver signed off." src="https://raw.githubusercontent.com/peak-australia/.github/main/assets/diagrams/how-work-flows.svg">
 </picture>
 
 <details>
@@ -85,21 +79,8 @@ Security problems: see [SECURITY.md](./SECURITY.md), never an issue.
 
 <div align="center">
 
-<sub>DESIGNED, BUILT AND RUN BY</sub>
+<br>
 
-<a href="https://buungroup.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://assets.buungroup.com/brand/logo/buungroup-lockup-on-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://assets.buungroup.com/brand/logo/buungroup-lockup-on-light.png">
-    <img alt="Buun Group" src="https://assets.buungroup.com/brand/logo/buungroup-lockup-on-light.png" height="40">
-  </picture>
-</a>
-
-<sub>Web and mobile products, platforms and infrastructure, from first design to live operations.<br>
-Building something? <a href="https://buungroup.com">buungroup.com</a></sub>
-
-<br><br>
-
-<sub>© Peak Physique Pty Ltd · ABN 48 695 910 779</sub>
+<a href="https://buungroup.com"><img alt="Designed, built and run by Buun Group. © Peak Physique Pty Ltd, ABN 48 695 910 779" src="https://raw.githubusercontent.com/peak-australia/.github/main/assets/readme-footer.webp" width="100%"></a>
 
 </div>
