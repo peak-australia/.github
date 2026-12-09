@@ -19,7 +19,7 @@ The organisation's public profile and shared defaults.
 
 The members-only page lives in [`.github-private`](https://github.com/peak-australia/.github-private) and is visible only to organisation members.
 
-Images come from the Peak and Buun Group asset CDNs, so changing a logo there updates this page. Everything here is public: never add repository names, internal links or anything you would not put on the website.
+Banners and the footer are rendered images in `assets/` (brand fonts, so they look the same in light and dark themes). Everything here is public: never add repository names, internal links or anything you would not put on the website.
 
 Commits follow Conventional Commits and credit no AI tool.
 

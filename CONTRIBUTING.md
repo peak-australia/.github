@@ -16,7 +16,7 @@ Each repository has its own `CONTRIBUTING.md` with its setup, checks and rules; 
 ```diagram
 flow "How work flows" direction=down desc="Work happens on a feat branch, which opens a pull request into dev. The PR flow check moves any pull request aimed at main back to dev, and the checks must pass before one approval and a squash merge. Merging into dev deploys the preview site. The platform team promotes dev to main in its own pull request, and the release gate deploys production only when every check passed and an approver signed off."
 
-node feat step "feat/* branch" sub="in your fork or the repo" icon=lucide:git-branch
+node feat step "feat/* branch" sub="on a branch in the repo" icon=lucide:git-branch
 node checks service "PR flow and checks" sub="Verify, standards, no AI co-authors" icon=lucide:list-checks
 node dev step "dev" sub="one approval, squash merge" icon=lucide:git-merge
 node preview client "Preview site" sub="check your change here"
@@ -34,10 +34,10 @@ gate -> live : "yes: deploys to"
 
 </details>
 
-<!-- diagram:start id="how-work-flows" hash="aab68ecc67cd" -->
+<!-- diagram:start id="how-work-flows" hash="22e89bbaed98" -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/how-work-flows.dark.svg">
-  <img alt="How work flows: 7 nodes, 6 connections. Work happens on a feat branch, which opens a pull request into dev. The PR flow check moves any pull request aimed at main back to dev, and the checks must pass before one approval and a squash merge. Merging into dev deploys the preview site. The platform team promotes dev to main in its own pull request, and the release gate deploys production only when every check passed and an approver signed off." src="https://raw.githubusercontent.com/peak-australia/.github/main/assets/diagrams/how-work-flows.svg">
+  <img alt="How work flows: 7 nodes, 6 connections. Work happens on a feat branch, which opens a pull request into dev. The PR flow check moves any pull request aimed at main back to dev, and the checks must pass before one approval and a squash merge. Merging into dev deploys the preview site. The platform team promotes dev to main in its own pull request, and the release gate deploys production only when every check passed and an approver signed off." src="assets/diagrams/how-work-flows.svg">
 </picture>
 
 <details>
@@ -45,7 +45,7 @@ gate -> live : "yes: deploys to"
 
 **Nodes:**
 
-- feat/* branch (in your fork or the repo), step
+- feat/* branch (on a branch in the repo), step
 - PR flow and checks (Verify, standards, no AI co-authors), service
 - dev (one approval, squash merge), step
 - Preview site (check your change here), client
