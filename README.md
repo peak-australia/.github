@@ -29,6 +29,13 @@ Commits follow Conventional Commits and credit no AI tool.
 
 <br>
 
-<a href="https://buungroup.com"><img alt="Designed, built and run by Buun Group. © Peak Physique Pty Ltd, ABN 48 695 910 779" src="assets/readme-footer.webp" width="100%"></a>
+<p><sub>Designed, built and run by</sub></p>
+
+<a href="https://buungroup.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://assets.buungroup.com/brand/ads/ad-728x90-dark.webp">
+  <img alt="Buun Group: software that holds up" src="https://assets.buungroup.com/brand/ads/ad-728x90-light.webp" width="728">
+</picture></a>
+
+<p><sub>&copy; Peak Physique Pty Ltd, ABN 48 695 910 779</sub></p>
 
 </div>
